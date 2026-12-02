@@ -57,9 +57,11 @@ This plugin **focuses exclusively on video compression and thumbnail generation*
 | **iOS (SwiftPM)**    | ✅ **Full Support** | iOS 15.0+              | Current Flutter toolchains         |
 | **iOS (CocoaPods)**  | ✅ **Full Support** | iOS 12.0+              | Legacy Flutter toolchain metadata  |
 
-The package requires Flutter 3.47 or newer and Dart 3.13 or newer. Android
-apps can use either Flutter's legacy KGP compatibility mode or AGP 9 built-in
-Kotlin; enabling built-in Kotlin requires Flutter 3.47 or newer.
+Version 4.0.0 requires Flutter 3.50 or newer with Dart 3.14 through 3.x.
+The compressor API uses design-neutral Flutter types. The example uses
+standalone [`material_ui`](https://pub.dev/packages/material_ui).
+Android apps can use Flutter's legacy Kotlin Gradle plugin compatibility
+mode or AGP 9 built-in Kotlin.
 
 ## 🚀 **Quick Start**
 
@@ -69,7 +71,7 @@ Add to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  v_video_compressor: ^3.0.1
+  v_video_compressor: ^4.0.0
   file_picker: ^8.0.0 # For video selection
   # OR
   image_picker: ^1.0.7 # Alternative for video selection
@@ -951,13 +953,12 @@ The plugin provides comprehensive logging:
 
 ## 🎨 **Example Projects**
 
-Check the [example directory](example/) for complete sample applications:
+Run the [Android or iOS example](example/README.md) to choose a video,
+generate a thumbnail, and compress or crop the video while watching live
+progress. The example also includes an advanced 4K compression screen.
 
-- **Basic compression** with progress tracking
-- **Advanced configuration** examples
-- **Thumbnail generation** demos
-- **Batch processing** implementation
-- **UI integration** patterns
+The example README includes verification commands for widget tests and a
+device integration test that uses bundled video fixtures.
 
 ## 📚 **Additional Resources**
 

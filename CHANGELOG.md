@@ -1,9 +1,9 @@
-## Unreleased — Flutter 3.50 migration
+## 4.0.0 - 2026-12-02
 
-- Require Flutter 3.50 and Dart 3.14 or newer compatible versions.
-- Migrate maintained Material/Cupertino imports to `material_ui`/`cupertino_ui` where used and apply the official Dart fixes.
-- UI-facing theme and widget types now belong to the new design packages. Consumers must migrate together; legacy SDK `ThemeData`/`TextTheme` are distinct types. Treat this as a breaking release before publishing; no release is performed by this migration.
-- Development examples may use `pubspec_overrides.yaml` for migrated sibling packages. Release compatible dependency versions and update hosted constraints before independent distribution.
+- Raise the SDK minimum to Flutter 3.50 and Dart 3.14 for this checkout.
+- Use standalone `material_ui` in the example and its widget tests. The compression and thumbnail API uses design-neutral Flutter types.
+- Update the example's gallery integration to Gal 3 and document its video picker and device checks.
+- Update the Android build to Gradle 9.5, AGP 9.3.1, and Kotlin Gradle Plugin 2.4.20. Run Android and iOS compatibility CI with Flutter 3.50.
 
 ## [3.0.1] - 2026-11-10
 
